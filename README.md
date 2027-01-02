@@ -1,8 +1,10 @@
-# Cybersecurity Notes
+﻿# Cybersecurity Notes
+
+![cybersecurity notes overview](screenshot.png)
 
 A beginner-friendly cybersecurity learning path with original explanations, practical examples, solved exercises, and defensive coding challenges. It starts with security principles and networking, then covers applications, accounts, security operations, and incident response.
 
-The course contains 34 chapters. Each chapter has a learning goal, beginner-level explanations, solved questions, and a solved coding or defensive practice challenge.
+The course contains 34 lessons. Each lesson has a learning goal, beginner-level explanations, solved questions, and a solved coding or defensive practice challenge.
 
 ## Who these notes are for
 
@@ -10,7 +12,7 @@ These notes are for learners beginning cybersecurity study. Basic computer use i
 
 ## How to study
 
-1. Read the chapters in order and keep a small glossary of new terms.
+1. Read the lessons in order and keep a small glossary of new terms.
 2. Explain each concept in your own words before reading the solved exercise answer.
 3. Try the coding challenge using fictional data or a local isolated practice environment.
 4. Compare your result with the worked solution and note what you would improve.
@@ -20,7 +22,7 @@ Security testing must be limited to systems you own or systems for which you hav
 
 ## Learning path
 
-| Stage | Chapters | Focus |
+| Stage | Lessons | Focus |
 | --- | --- | --- |
 | Orientation and risk | 001-004, 022-023 | Security goals, cybercrime, financial impact, safe understanding of hidden services, governance, and vulnerability management |
 | Network foundations | 005-008 | Network components, layers, transport, ports, and firewalls |
@@ -33,42 +35,42 @@ Security testing must be limited to systems you own or systems for which you hav
 | Architecture and access design | 034 | Trust boundaries, defense in depth, and zero-trust access principles |
 | Review and planning | 018-021 | Exam questions, scenario practice, syllabus, and study plan |
 
-## Chapters
+## Lessons
 
-1. [Chapter 001 - Start Your Cybersecurity Learning Path](notes/001-start-your-cybersecurity-learning-path.md)
-2. [Chapter 002 - Recognize Cybercrime and Report It](notes/002-recognize-cybercrime-and-report-it.md)
-3. [Chapter 003 - Understand the Cost of Cyber Incidents](notes/003-understand-the-cost-of-cyber-incidents.md)
-4. [Chapter 004 - Understand the Dark Web Safely](notes/004-understand-the-dark-web-safely.md)
-5. [Chapter 005 - Learn Networking Foundations](notes/005-learn-networking-foundations.md)
-6. [Chapter 006 - Understand Network Layers](notes/006-understand-network-layers.md)
-7. [Chapter 007 - Understand Transport Protocols and Ports](notes/007-understand-transport-protocols-and-ports.md)
-8. [Chapter 008 - Use Firewalls to Limit Network Access](notes/008-use-firewalls-to-limit-network-access.md)
-9. [Chapter 009 - Understand Web Application Security Basics](notes/009-understand-web-application-security-basics.md)
-10. [Chapter 010 - Map Assets and Understand Port Scanning](notes/010-map-assets-and-understand-port-scanning.md)
-11. [Chapter 011 - Recognize Network Attack Patterns](notes/011-recognize-network-attack-patterns.md)
-12. [Chapter 012 - Protect Web Applications from Common Attacks](notes/012-protect-web-applications-from-common-attacks.md)
-13. [Chapter 013 - Protect Wi-Fi and Wireless Networks](notes/013-protect-wifi-and-wireless-networks.md)
-14. [Chapter 014 - Build Strong Password and Account Habits](notes/014-build-strong-password-and-account-habits.md)
-15. [Chapter 015 - Understand Authorized Penetration Testing](notes/015-understand-authorized-penetration-testing.md)
-16. [Chapter 016 - Monitor Security Operations](notes/016-monitor-security-operations.md)
-17. [Chapter 017 - Respond to Security Incidents](notes/017-respond-to-security-incidents.md)
-18. [Chapter 018 - Review with a Cybersecurity Exam](notes/018-review-with-a-cybersecurity-exam.md)
-19. [Chapter 019 - Practice with Cybersecurity Scenarios](notes/019-practice-with-cybersecurity-scenarios.md)
-20. [Chapter 020 - Follow the Cybersecurity Syllabus](notes/020-follow-the-cybersecurity-syllabus.md)
-21. [Chapter 021 - Follow a Beginner Cybersecurity Study Plan](notes/021-follow-a-beginner-cybersecurity-study-plan.md)
-22. [Chapter 022 - Govern Cybersecurity Risk and Policy](notes/022-govern-cybersecurity-risk-and-policy.md)
-23. [Chapter 023 - Manage Assets, Vulnerabilities, and Patches](notes/023-manage-assets-vulnerabilities-and-patches.md)
-24. [Chapter 024 - Manage Identity and Access](notes/024-manage-identity-and-access.md)
-25. [Chapter 025 - Understand Cryptography and Keys](notes/025-understand-cryptography-and-keys.md)
-26. [Chapter 026 - Secure Endpoints and Operating Systems](notes/026-secure-endpoints-and-operating-systems.md)
-27. [Chapter 027 - Build Software Securely](notes/027-build-software-securely.md)
-28. [Chapter 028 - Secure Cloud Services](notes/028-secure-cloud-services.md)
-29. [Chapter 029 - Protect Data and Plan Recovery](notes/029-protect-data-and-plan-recovery.md)
-30. [Chapter 030 - Recognize Phishing and Social Engineering](notes/030-recognize-phishing-and-social-engineering.md)
-31. [Chapter 031 - Preserve Digital Evidence](notes/031-preserve-digital-evidence.md)
-32. [Chapter 032 - Secure Mobile and IoT Devices](notes/032-secure-mobile-and-iot-devices.md)
-33. [Chapter 033 - Protect Physical Spaces and Devices](notes/033-protect-physical-spaces-and-devices.md)
-34. [Chapter 034 - Design Secure Architecture and Zero Trust](notes/034-design-secure-architecture-and-zero-trust.md)
+1. [Lesson 001 - Start Your Cybersecurity Learning Path](lessons/001-start-your-cybersecurity-learning-path.md)
+2. [Lesson 002 - Recognize Cybercrime and Report It](lessons/002-recognize-cybercrime-and-report-it.md)
+3. [Lesson 003 - Understand the Cost of Cyber Incidents](lessons/003-understand-the-cost-of-cyber-incidents.md)
+4. [Lesson 004 - Understand the Dark Web Safely](lessons/004-understand-the-dark-web-safely.md)
+5. [Lesson 005 - Learn Networking Foundations](lessons/005-learn-networking-foundations.md)
+6. [Lesson 006 - Understand Network Layers](lessons/006-understand-network-layers.md)
+7. [Lesson 007 - Understand Transport Protocols and Ports](lessons/007-understand-transport-protocols-and-ports.md)
+8. [Lesson 008 - Use Firewalls to Limit Network Access](lessons/008-use-firewalls-to-limit-network-access.md)
+9. [Lesson 009 - Understand Web Application Security Basics](lessons/009-understand-web-application-security-basics.md)
+10. [Lesson 010 - Map Assets and Understand Port Scanning](lessons/010-map-assets-and-understand-port-scanning.md)
+11. [Lesson 011 - Recognize Network Attack Patterns](lessons/011-recognize-network-attack-patterns.md)
+12. [Lesson 012 - Protect Web Applications from Common Attacks](lessons/012-protect-web-applications-from-common-attacks.md)
+13. [Lesson 013 - Protect Wi-Fi and Wireless Networks](lessons/013-protect-wifi-and-wireless-networks.md)
+14. [Lesson 014 - Build Strong Password and Account Habits](lessons/014-build-strong-password-and-account-habits.md)
+15. [Lesson 015 - Understand Authorized Penetration Testing](lessons/015-understand-authorized-penetration-testing.md)
+16. [Lesson 016 - Monitor Security Operations](lessons/016-monitor-security-operations.md)
+17. [Lesson 017 - Respond to Security Incidents](lessons/017-respond-to-security-incidents.md)
+18. [Lesson 018 - Review with a Cybersecurity Exam](lessons/018-review-with-a-cybersecurity-exam.md)
+19. [Lesson 019 - Practice with Cybersecurity Scenarios](lessons/019-practice-with-cybersecurity-scenarios.md)
+20. [Lesson 020 - Follow the Cybersecurity Syllabus](lessons/020-follow-the-cybersecurity-syllabus.md)
+21. [Lesson 021 - Follow a Beginner Cybersecurity Study Plan](lessons/021-follow-a-beginner-cybersecurity-study-plan.md)
+22. [Lesson 022 - Govern Cybersecurity Risk and Policy](lessons/022-govern-cybersecurity-risk-and-policy.md)
+23. [Lesson 023 - Manage Assets, Vulnerabilities, and Patches](lessons/023-manage-assets-vulnerabilities-and-patches.md)
+24. [Lesson 024 - Manage Identity and Access](lessons/024-manage-identity-and-access.md)
+25. [Lesson 025 - Understand Cryptography and Keys](lessons/025-understand-cryptography-and-keys.md)
+26. [Lesson 026 - Secure Endpoints and Operating Systems](lessons/026-secure-endpoints-and-operating-systems.md)
+27. [Lesson 027 - Build Software Securely](lessons/027-build-software-securely.md)
+28. [Lesson 028 - Secure Cloud Services](lessons/028-secure-cloud-services.md)
+29. [Lesson 029 - Protect Data and Plan Recovery](lessons/029-protect-data-and-plan-recovery.md)
+30. [Lesson 030 - Recognize Phishing and Social Engineering](lessons/030-recognize-phishing-and-social-engineering.md)
+31. [Lesson 031 - Preserve Digital Evidence](lessons/031-preserve-digital-evidence.md)
+32. [Lesson 032 - Secure Mobile and IoT Devices](lessons/032-secure-mobile-and-iot-devices.md)
+33. [Lesson 033 - Protect Physical Spaces and Devices](lessons/033-protect-physical-spaces-and-devices.md)
+34. [Lesson 034 - Design Secure Architecture and Zero Trust](lessons/034-design-secure-architecture-and-zero-trust.md)
 
 ## Learning outcomes
 
